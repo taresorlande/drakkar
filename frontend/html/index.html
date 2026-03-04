@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Drakkar - Incursões Vikings</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/gsap.css">
+</head>
+
+<body>
+    <header>
+        <div class="topo">
+            <img src="../img/drakkar.jpg" alt="Logo Drakkar">
+            <h1>Drakkar</h1>
+        </div>
+        <p>Inscreva seu nome nas sagas — Erga velas rumo à glória!</p>
+        <p>Do fiorde ao fogo: prepare sua jornada de conquista!</p>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="#batalhas">Portifólio</a></li>
+                <li><a href="#lotacao">Lotação</a></li>
+                <li><a href="#aluguel">Equipamentos</a></li>
+                <li><a href="#agendamento">Agendamento</a></li>
+                <li><a href="#rotas">Rotas</a></li>
+                <li><a href="#bencao">Benção</a></li>
+                <li><a href="#parceiros">Parceiros</a></li>
+            </ul>
+        </nav>
+
+        <div class="audio-player">
+            <audio controls autoplay loop>
+                <source src="../audio/musica-viking.mp3" type="audio/mpeg">
+                Seu navegador não suporta áudio HTML5.
+            </audio>
+        </div>
+    </header>
+
+    <main>
+        <section class="conteudorevelar">
+            <div class="revelar1">
+                <h2 class="textotipo1">A Saga e o Propósito</h2>
+                <p class="textotipo1">
+                    Nos ventos do Norte ecoam canções antigas, sussurradas por escudos gastos e velas rasgadas.
+                    <br>
+                    O Drakkar não é apenas um navio, é a promessa de glória, a trilha de um povo que recusa a
+                    inércia.
+                    <br>
+                    Navegamos entre o mito e a história, despertando o espírito guerreiro adormecido em cada
+                    alma.
+                    <br><br>
+                    Nosso propósito é forjar jornadas.
+                    <br>
+                    Que cada remada seja um verso na saga da sua existência.
+                    <br>
+                    A cada incursão, revivemos as epopeias esquecidas, conectando corações modernos com o fogo
+                    ancestral.
+                    <br>
+                    Que todos que embarquem conosco regressem não apenas com ouro ou vitória, mas com uma lenda
+                    própria
+                    a
+                    ser contada sob as estrelas.
+                </p>
+            </div>
+            <div class="revelar2">
+                <img src="../img/drakkar-chegando.jpg" alt="Drakkar se aproximando">
+            </div>
+        </section>
+
+        <!-- Batalhas -->
+        <section class="batalhas" id="batalhas">
+            <h2>Portfólio de Batalhas</h2>
+            <div class="carrossel">
+                <button class="carrossel-btn left" onclick="moverSlide(-1)">&#10094;</button>
+
+                <div class="slides">
+                    <img src="../img/batalha8.jpg" alt="Batalha 1">
+                    <img src="../img/batalha2.jpg" alt="Batalha 2">
+                    <img src="../img/batalha3.jpg" alt="Batalha 3">
+                    <img src="../img/batalha4.jpg" alt="Batalha 4">
+
+                    <img src="../img/batalha5.jpg" alt="Batalha 5">
+                    <img src="../img/batalha6.jpg" alt="Batalha 6">
+                    <img src="../img/batalha7.jpg" alt="Batalha 7">
+                    <img src="../img/batalha1.jpg" alt="Batalha 8">
+                </div>
+
+                <button class="carrossel-btn right" onclick="moverSlide(1)">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- Lotação de Embarcações -->
+        <section class="lotacao" id="lotacao">
+            <h2>Lotação de Drakkars</h2>
+            <div class="drakkar-colunas">
+                <!-- Coluna 1 -->
+                <div class="drakkar-coluna">
+                    <div class="drakkar">
+                        <img src="../img/lobo-do-mar.jpg" alt="Lobo do Mar">
+                        <h3>"Lobo do Mar"</h3>
+                        <p>18/16 guerreiros</p>
+                    </div>
+                    <div class="drakkar">
+                        <img src="../img/tempestade-de-odin.jpg" alt="Tempestade de Odin">
+                        <h3>"Tempestade de Odin"</h3>
+                        <p>22/30 guerreiros</p>
+                    </div>
+                    <div class="drakkar">
+                        <img src="../img/serpente-do-norte.jpg" alt="Serpente do Norte">
+                        <h3>"Serpente do Norte"</h3>
+                        <p>10/20 guerreiros</p>
+                    </div>
+                </div>
+
+                <!-- Coluna 2 -->
+                <div class="drakkar-coluna">
+                    <div class="drakkar">
+                        <img src="../img/martelo-de-thor.jpg" alt="Martelo de Thor">
+                        <h3>"Martelo de Thor"</h3>
+                        <p>20/28 guerreiros</p>
+                    </div>
+                    <div class="drakkar">
+                        <img src="../img/corvo-sagrado.jpg" alt="Corvo Sagrado">
+                        <h3>"Corvo Sagrado"</h3>
+                        <p>14/24 guerreiros</p>
+                    </div>
+
+                    <div class="drakkar">
+                        <img src="../img/dragao-gelado.jpg" alt="Dragão Gelado">
+                        <h3>"Dragão Gelado"</h3>
+                        <p>19/24 guerreiros</p>
+                    </div>
+
+                </div>
+
+                <!-- Coluna 3 -->
+                <div class="drakkar-coluna">
+                    <div class="drakkar">
+                        <img src="../img/lanca-do-valhalla.jpg" alt="Lança do Valhalla">
+                        <h3>"Lança do Valhalla"</h3>
+                        <p>25/25 guerreiros</p>
+                    </div>
+                    <div class="drakkar">
+                        <img src="../img/presa-da-serpente.jpg" alt="Presa da Serpente">
+                        <h3>"Presa da Serpente"</h3>
+                        <p>12/16 guerreiros</p>
+                    </div>
+                    <div class="drakkar">
+                        <img src="../img/nevoa-do-fiorde.jpg" alt="Névoa do Fiorde">
+                        <h3>"Névoa do Fiorde"</h3>
+                        <p>16/22 guerreiros</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Aluguel de Equipamentos -->
+        <section class="aluguel" id="aluguel">
+            <h2>Aluguel de Armamento & Armaduras</h2>
+            <div class="equipamentos-grid">
+                <div class="equipamento">
+                    <img src="../img/machado.jpg" alt="Machado de Batalha">
+                    <h3>Machado de Batalha</h3>
+                    <p>Lâmina dupla, empunhadura em couro</p>
+                    <span>30 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/espada.jpg" alt="Espada Longa">
+                    <h3>Espada Longa</h3>
+                    <p>Forjada com runas de proteção</p>
+                    <span>50 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/escudo.jpg" alt="Escudo Redondo">
+                    <h3>Escudo Redondo</h3>
+                    <p>Madeira reforçada com ferro</p>
+                    <span>20 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/cota.jpg" alt="Cota de Malha">
+                    <h3>Cota de Malha</h3>
+                    <p>Proteção de torso com elos metálicos</p>
+                    <span>70 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/elmo.jpg" alt="Elmo Viking">
+                    <h3>Elmo Viking</h3>
+                    <p>Metal fundido com proteção nasal</p>
+                    <span>25 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/lança.jpg" alt="Lança Rúnica">
+                    <h3>Lança Rúnica</h3>
+                    <p>Ponta de ferro, cabo longo entalhado</p>
+                    <span>35 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/arco.jpg" alt="Arco Curto">
+                    <h3>Arco Curto</h3>
+                    <p>Madeira flexível com aljava de 10 flechas</p>
+                    <span>40 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/mangual.jpg" alt="Mangual de Guerra">
+                    <h3>Mangual de Guerra</h3>
+                    <p>Corrente com esfera cravejada</p>
+                    <span>55 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/martelo.jpg" alt="Martelo de Combate">
+                    <h3>Martelo de Combate</h3>
+                    <p>Peso pesado, ideal para armaduras</p>
+                    <span>60 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/adaga.jpg" alt="Adaga Curva">
+                    <h3>Adaga Curva</h3>
+                    <p>Curta distância, ideal para furtividade</p>
+                    <span>15 Dracmas</span>
+                </div>
+                <div class="equipamento">
+                    <img src="../img/espada_curta.jpg" alt="Espada Curta">
+                    <h3>Espada Curta</h3>
+                    <p>Ideal para combates corpo a corpo em espaços fechados</p>
+                    <span>28 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/capacete_com_chifres.jpg" alt="Capacete com Chifres">
+                    <h3>Capacete com Chifres</h3>
+                    <p>Visual intimidador, uso cerimonial (não recomendado para batalha)</p>
+                    <span>18 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/escudo_torre.jpg" alt="Escudo Torre">
+                    <h3>Escudo Torre</h3>
+                    <p>Proteção total do corpo, ideal para formações defensivas</p>
+                    <span>45 Dracmas</span>
+                </div>
+
+                <div class="equipamento">
+                    <img src="../img/armadura_couro.jpg" alt="Armadura de Couro">
+                    <h3>Armadura de Couro</h3>
+                    <p>Mais leve e flexível que a cota de malha, boa mobilidade</p>
+                    <span>38 Dracmas</span>
+                </div>
+            </div>
+        </section>
+
+        <section class="rotas" id="rotas">
+            <h2>Rotas Marítimas</h2>
+            <div class="rotas-grid">
+
+                <div class="rota">
+                    <h3>Rota 1: Kattegat → Londres</h3>
+                    <p>Incursão pelo Canal da Mancha rumo ao Reino de Wessex.</p>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d112108.6308256256!2d0.028021917394190294!3d51.50732199004502!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x464f982e8a3ef62f%3A0xf78a2e4cb987e92a!2sKattegat%2C%20Noruega!3m2!1d58.170821!2d7.9998179!4m5!1s0x487603552b06294d%3A0xd7b401716f2f8ee4!2sLondres!3m2!1d51.5072178!2d-0.1275862!5e0!3m2!1spt-BR!2sbr!4v1718123456789"
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="rota">
+                    <h3>Rota 2: Bergen → Dublin</h3>
+                    <p>Travessia pelo Mar do Norte até os reinos gaélicos.</p>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d118457.4478526396!2d-6.260309702543902!3d53.34980526896181!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x463cf94dbd29234d%3A0x3a8429b8f4a2d853!2sBergen%2C%20Noruega!3m2!1d60.3912628!2d5.3220544!4m5!1s0x48670e9c4c7751e5%3A0xcda76e1ea8c0e54b!2sDublin!3m2!1d53.3498053!2d-6.2603097!5e0!3m2!1spt-BR!2sbr!4v1718123467890"
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+                <div class="rota">
+                    <h3>Rota 3: Reykjavik → Paris</h3>
+                    <p>Desembarque surpresa nas margens do rio Sena.</p>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m28!1m12!1m3!1d104712.690551687!2d2.3522219!3d48.856614!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!4m13!3e2!4m5!1s0x48d60f2ff3b0cf67%3A0xb1f936a30f6e0f0!2sReykjavik%2C%20Isl%C3%A2ndia!3m2!1d64.146582!2d-21.9426354!4m5!1s0x47e671c13cdb3efb%3A0x7ce62b1e855e6e7!2sParis!3m2!1d48.856614!2d2.3522219!5e0!3m2!1spt-BR!2sbr!4v1718123478901"
+                        width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="bencao-deuses" id="bencao">
+            <h2>Escolha a Benção dos Deuses</h2>
+            <p>Antes de zarpar, receba a benção de um deus nórdico e fortaleça sua jornada!</p>
+
+            <form class="escolha-deus">
+                <div class="deus">
+                    <input type="radio" id="odin" name="deus" value="Odin" required>
+                    <label for="odin">
+                        <img src="../img/odin.jpg" alt="Odin">
+                        <h3>Odin</h3>
+                        <p>Deus da sabedoria e guerra. Concede visão estratégica, liderança e proteção em batalha.</p>
+                    </label>
+                </div>
+
+                <div class="deus">
+                    <input type="radio" id="thor" name="deus" value="Thor">
+                    <label for="thor">
+                        <img src="../img/thor.jpg" alt="Thor">
+                        <h3>Thor</h3>
+                        <p>Deus do trovão. Oferece força incomparável, coragem inabalável e resistência sobre-humana.
+                        </p>
+                    </label>
+                </div>
+
+                <div class="deus">
+                    <input type="radio" id="freya" name="deus" value="Freya">
+                    <label for="freya">
+                        <img src="../img/freya.jpg" alt="Freya">
+                        <h3>Freya</h3>
+                        <p>Deusa do amor e destino. Atrai aliados fiéis, sorte nos mares e cura espiritual.</p>
+                    </label>
+                </div>
+
+                <div class="deus">
+                    <input type="radio" id="loki" name="deus" value="Loki">
+                    <label for="loki">
+                        <img src="../img/loki.jpg" alt="Loki">
+                        <h3>Loki</h3>
+                        <p>Deus da astúcia e caos. Garante furtividade, improviso em combate e rotas inesperadas.</p>
+                    </label>
+                </div>
+
+                <div class="deus">
+                    <input type="radio" id="hela" name="deus" value="Hela">
+                    <label for="hela">
+                        <img src="../img/hela.jpg" alt="Hela">
+                        <h3>Hela</h3>
+                        <p>Deusa dos mortos. Concede domínio sobre o medo, imunidade ao pânico e invocação de
+                            ancestrais.</p>
+                    </label>
+                </div>
+
+                <div class="deus">
+                    <input type="radio" id="heimdall" name="deus" value="Heimdall">
+                    <label for="heimdall">
+                        <img src="../img/heimdall.jpg" alt="Heimdall">
+                        <h3>Heimdall</h3>
+                        <p>Guardião da ponte Bifröst. Concede percepção aguçada, reflexos divinos e vigilância
+                            constante.</p>
+                    </label>
+                </div>
+
+                <button type="submit">Receber Benção</button>
+            </form>
+        </section>
+
+        <!-- Formulário de Agendamento -->
+        <section class="agendamento" id="agendamento">
+            <h2>Agendar Incursão</h2>
+            <form>
+                <label for="nome">Nome do Guerreiro:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="regiao">Região de Origem:</label>
+                <select id="regiao" name="regiao" required>
+                    <option value="dinamarca">Dinamarca</option>
+                    <option value="noruega">Noruega</option>
+                    <option value="finlandia">Finlândia</option>
+                    <option value="suecia">Suécia</option>
+                    <option value="islandia">Islândia</option>
+                </select>
+
+                <label for="destino">Destino da Incursão:</label>
+                <input type="text" id="destino" name="destino" placeholder="Ex: Paris, Londres..." required>
+
+                <label for="data">Data da Partida:</label>
+                <input type="date" id="data" name="data" required>
+
+                <button type="submit">Agendar</button>
+            </form>
+        </section>
+
+        <!-- Section para os Parceiros -->
+        <section class="parceiros" id="parceiros">
+            <h2>Nossos Parceiros</h2>
+            <div class="parceiros-grid">
+                <div class="parceiro">
+                    <img src="../img/forja-do-fogo-eterno.jpg" alt="Forja do Fogo Eterno">
+                    <h3>Forja do Fogo Eterno</h3>
+                    <p>Armas e armaduras forjadas com fúria e precisão nórdica.</p>
+                </div>
+                <div class="parceiro">
+                    <img src="../img/construtores-do-fiorde.jpg" alt="Construtores do Fiorde">
+                    <h3>Construtores do Fiorde</h3>
+                    <p>Drakkars esculpidos nas árvores sagradas de Yggdrasil.</p>
+                </div>
+                <div class="parceiro">
+                    <img src="../img/capacetes-valhalla.jpg" alt="Capacetes Valhalla">
+                    <h3>Capacetes Valhalla</h3>
+                    <p>Proteção para a cabeça e glória garantida nas batalhas.</p>
+                </div>
+                <div class="parceiro">
+                    <img src="../img/suprimentos-nordicos.jpg" alt="Suprimentos Nórdicos">
+                    <h3>Suprimentos Nórdicos</h3>
+                    <p>Rações, mantos e runas para incursões prolongadas.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>🪓 Que os deuses guiem sua jornada. Valhalla aguarda!</p>
+    </footer>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/ScrollTrigger.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.3.1/dist/lenis.min.js"></script>
+    <script src="../js/gsap.js" type="text/javascript"></script>
+    <script src="../js/script.js" type="text/javascript"></script>
+</body>
+
+</html>
